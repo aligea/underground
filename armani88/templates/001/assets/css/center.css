@@ -1,0 +1,306 @@
+.contact {
+	position:relative;
+	margin-top:7px;
+	margin-bottom:-25px;
+	margin-left:5px;
+}
+
+.step {
+-moz-border-radius:10px;
+-o-border-radius:10px;
+-webkit-border-radius:10px;
+border-radius:10px;
+
+-moz-box-shadow:17px 17px 16px #000;
+-o-box-shadow:17px 17px 16px #000;
+-webkit-box-shadow:17px 17px 16px #000;
+box-shadow:17px 17px 16px #000;
+}
+
+.step img {
+margin-bottom:-2px;
+}
+
+.totaljackpot {
+	position:absolute;
+	width:210px;
+	height:77px;
+	z-index:99;
+	top:-29px;
+	right:-5px;
+	line-height:73px;
+	font-size:23px;
+	color:#ffffff;
+	padding-left:95px;
+	background:url(../images/bg_jackpot.png) no-repeat;
+}
+
+.sidebank {
+	position:relative;
+	top:-15px;
+}
+
+.content_bank {
+	width:251px;
+	height:168px;
+	background-color:#272727;
+	padding:7px 10px 0px 10px;
+}
+
+.content_bank img {
+	margin:3px 8px;
+}
+
+.centercontent {
+	background-color:#171717;
+	padding:5px 15px;
+	border:1px solid #222;
+	
+	-moz-box-shadow:0 0 20px #000 inset;
+	-o-box-shadow:0 0 20px #000 inset;
+	-webkit-box-shadow:0 0 20px #000 inset;
+	box-shadow:0 -10px 20px #000 inset;
+	
+}
+
+.centercontent li {
+margin:0;
+margin:5px 0;
+}
+
+#center .img_pengumuman {
+display:block;
+width:807px;
+height:256px;
+background:url(../images/pengumuman.png) no-repeat;
+cursor:pointer;
+margin:0 auto;
+
+-moz-transition-duration:0.5s;
+-o-transition-duration:0.5s;
+-webkit-transition-duration:0.5s;
+transition-duration:0.5s;
+}
+
+#center .img_pengumuman:hover {
+width:807px;
+height:256px;
+background:url(../images/pengumuman_hover.png) no-repeat;
+}
+
+
+.post-home {
+background:url(../images/bg_posthome.png) repeat-x top;
+background-color:#111111;
+border-left:1px solid #232323;
+border-right:1px solid #232323;
+padding:0px;
+margin-top:20px;
+}
+
+.lastdepo, .lastwd {
+float:left;
+font-family:centuryGothic;
+display:block;
+width:313px;
+height:196px;
+}
+
+.menumember, .menumember li {
+margin:0; padding:0;
+list-style:none;
+}
+
+.menumember {
+margin-left:80px;
+}
+
+.menumember li {
+width:250px;
+float:left;
+}
+
+.menumember li a {
+display:block;
+color:#eee;
+padding:10px;
+margin:10px 0 0 10px;
+background-color:#555;
+border:1px solid #666;
+
+-moz-border-radius:5px;
+-o-border-radius:5px;
+-webkit-border-radius:5px;
+border-radius:5px;
+}
+
+.menumember li a:hover {
+background-color:#fff;
+color:#000;
+}
+
+.fixed_togel {
+width:230px;
+height:112px;
+display:block;
+margin-left:10px;
+background:url(../images/bg_togel.png) no-repeat;
+}
+
+.hasilTogel, .togelSelanjutnya, .tglTogel {
+display:block;
+}
+
+.tglTogel {
+text-align:left;
+margin-left:90px;
+padding-top:30px;
+font-family:centuryGothic;
+}
+
+.hasilTogel {
+color:#e4d859;
+text-align:center;
+font-size:40px;
+font-family:BebasNeue;
+letter-spacing:5px;
+margin-top:15px;
+}
+
+.togelSelanjutnya {
+color:#e4d859;
+text-align:center;
+margin-top:5px;
+font-family:centuryGothic;
+}
+
+.hdg_homenews {
+	width:968px;
+	height:57px;
+	background:url(../images/hdg_homenews.png) no-repeat;
+	position:relative;
+	left:-7px;
+	margin-top:20px;
+	margin-bottom:-9px;
+}
+
+.hdg_homenews a {
+	display:block;
+	width:205px;
+	height:70px;
+	position:absolute;
+	right:5px;
+}
+
+/* Home News */
+.news h3,
+.news h3 a
+{
+color:#fff;
+font-size:18px;
+font-weight:normal;
+margin:10px 0;
+line-height:normal;
+}
+
+.news h4,
+.news h4 a
+{
+color:#fff;
+font-size:14px;
+font-weight:normal;
+margin:10px 0;
+line-height:normal;
+}
+
+#center .homenews .homenewsimg {
+border:5px solid #fff;
+overflow:hidden;
+margin-bottom:7px;
+}
+
+#center .homenews .judul-homenews, #center .homenews .judul-homenews a {
+color:#f9ae00;
+font-size:21px;
+font-weight:normal;
+font-family:myriadcondbold;
+line-height:21px;
+}
+
+#center .homenews .simple-homenews {
+margin:0; padding:0;
+margin-top:5px;
+font-size:19px;
+line-height:22px;
+overflow:hidden;
+height:70px;
+}
+
+#center .homenews .more {
+font-size:16px;
+color:#f9ae00;
+margin:0; padding:0;
+display:block;
+margin-top:-5px;
+}
+
+.homenews tr td {
+padding:15px 15px;
+	background:url(../images/border_homegames.png) left repeat-y;
+}
+
+.homenews tr td:first-child {
+background:none;
+}
+
+.homenews tr td:last-child {
+padding-right:0px;
+}
+
+.homenews .simple {
+height:35px;
+overflow:hidden;
+}
+
+.cropimg {
+overflow:hidden;
+}
+
+.homenews .judulnews, .homenews .readmore {
+color:#f9ae00;
+}
+
+.homenews .judulnews, .homenews h3 {
+color:#fff;
+font-family:centuryGothic;
+font-weight:normal;
+font-size:14px;
+}
+
+
+/* Listing News */
+.morenews tr td {
+padding:30px 0 10px 0 ;
+border-bottom:1px dotted #222;
+}
+
+.morenews tr:first-child td {
+padding-top:0;
+}
+
+.morenews tr:last-child td {
+padding-bottom:0;
+border:none;
+}
+
+.detnews table{
+border:none;
+border-spacing:0;
+}
+
+.detnews table td{
+border-collapse:collapse;
+padding:5px 10px;
+}
+
+

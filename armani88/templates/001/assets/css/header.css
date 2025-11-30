@@ -1,0 +1,68 @@
+/* start HEADER - TOP */
+.bgheader {
+	background:url(../images/bgheader.jpg) repeat-x center top;
+	height:198px;
+}
+
+.headerWrapper {
+position:relative;
+}
+
+.logo {
+position:absolute;
+left:0;
+top:45px;
+}
+
+.topSubscribe {
+position:absolute;
+top:80px;
+left:200px;
+}
+
+.pinterest, .gplus {
+position:absolute;
+top:0;
+}
+
+.gplus {
+left:528px;
+}
+
+.pinterest {
+left:573px;
+cursor:pointer;
+}
+
+.jackpot {
+	width:232px;
+	height:43px;
+	background:url(../images/jackpot.png) no-repeat;
+	font-family:cambria;
+	font-size:34px;
+	font-weight:bold;
+	position:relative;
+	margin-left:-50px;
+	padding-top:55px;
+	text-align:center;
+	color:#e6a814;
+	
+	text-shadow:2px 2px 1px #00191f;
+}
+
+.runningtext {
+padding:0 10px;
+height:35px;
+}
+
+.runningtext_content {
+line-height:35px;
+padding:0 0px;
+color:#ababa8;
+}
+
+.shadow_topbanner {
+margin-top:-20px;
+margin-bottom:-20px;
+}
+

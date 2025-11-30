@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'bebasNeue';
+    src: url('../fonts/bebasneue/bebasneue.eot');
+    src: url('../fonts/bebasneue/bebasneue.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/bebasneue/bebasneue.woff') format('woff'),
+         url('../fonts/bebasneue/bebasneue.ttf') format('truetype'),
+         url('../fonts/bebasneue/bebasneue.svg#bebasneue') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'bigNoodleTitling';
+    src: url('../fonts/bignoodletitling/bignoodletitling.eot');
+    src: url('../fonts/bignoodletitling/bignoodletitling.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/bignoodletitling/bignoodletitling.woff') format('woff'),
+         url('../fonts/bignoodletitling/bignoodletitling.ttf') format('truetype'),
+         url('../fonts/bignoodletitling/bignoodletitling.svg#bignoodletitling') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+

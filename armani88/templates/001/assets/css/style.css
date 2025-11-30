@@ -1,0 +1,40 @@
+body {
+font-family: verdana;
+color:#757575;
+font-size:14px;
+background: url(../images/bgheader.png) repeat-x top; 
+background-color:#fff;
+margin:0; padding:0;
+}
+
+img {
+border:none;
+}
+
+a {
+color:#fff;
+text-decoration:none;
+}
+
+.container {
+width:960px;
+margin:0 auto;
+position:relative;
+}
+
+/* CLEAR STYLE */
+.clear, div.clear, li.clear, span.clear {
+clear:both;
+float:none;
+}
+
+
+/* margin - padding */
+.mleft6 {
+margin-left:6px;
+}
+ 
+.mleft14 {
+margin-left:10px;
+}
+ 

@@ -1,0 +1,10 @@
+div.message{
+}
+
+div.error{
+    background-color:#900;
+    border-width: 1px;
+    padding: 3px;
+	font-size:11px;
+	padding-left:5px; padding-right:5px;
+}

@@ -1,0 +1,44 @@
+#breadcrumb
+{
+	margin:0px; padding:0px;
+	font-size:12px;
+	color:#bbb;
+	line-height:32px;
+	font-weight:normal;
+	padding:0px 10px 0px 0px;
+	text-transform:capitalize;
+}
+
+#breadcrumb li
+{
+	margin:0px; padding:0px;
+    list-style-type:none;
+	float:left;
+	margin:0px 3px;
+}
+
+#breadcrumb li:first-child {
+margin-left:0px;
+}
+
+#breadcrumb li:last-child {
+margin-right:0px;
+}
+
+#breadcrumb a
+{
+    display:block;
+    text-decoration: none;
+    color:#999;
+}
+
+.home
+{
+    border: none;
+    margin: 8px 0px;
+}
+
+#breadcrumb a:hover
+{
+    color:#777;
+}

@@ -1,0 +1,689 @@
+@font-face {
+    font-family: 'myriad';
+    src: url('../fonts/myriad/myriadpro.eot');
+    src: url('../fonts/myriad/myriadpro.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/myriad/myriadpro.woff') format('woff'),
+         url('../fonts/myriad/myriadpro.ttf') format('truetype'),
+         url('../fonts/myriad/myriadpro.svg#myriadpro') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+html {
+   /* height: 100%*/
+}
+
+body {
+	background-repeat:no-repeat;
+	background-color:#000;
+	background-position:top;
+	background-attachment:scroll;
+	/*background-size: 100% 100%;*/
+    color: #eee;
+    font-family: myriad;
+    font-size: 14px;
+    line-height: 1.5em;
+    margin: 0;
+    padding: 0;
+}
+
+a, a:hover{
+	color:#ffd800;
+}
+
+a {
+color:#d4c700;
+}
+
+.container{
+max-width:960px;
+
+}
+
+.bgcontainer {
+background: rgba(0, 0, 0, 0.5);
+}
+
+
+
+#header{
+background:#a20000;
+padding:10px 20px;
+}
+
+.yellow {
+color:#ffd800;
+}
+
+.smaller {
+font-size:smaller;
+}
+
+.navbar {
+background:none;
+/*border-top:2px solid #e99603;
+border-bottom:2px solid #e99603;*/
+margin-top:10px;
+margin-bottom:0; 
+margin-bottom:10px;
+
+
+/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#f3ddba+0,e8b25a+50,e99603+51,fbd701+75,ca8200+100 */
+background: #f3ddba; /* Old browsers */
+background: -moz-linear-gradient(top, #f3ddba 0%, #e8b25a 50%, #e99603 51%, #fbd701 75%, #ca8200 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top, #f3ddba 0%,#e8b25a 50%,#e99603 51%,#fbd701 75%,#ca8200 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom, #f3ddba 0%,#e8b25a 50%,#e99603 51%,#fbd701 75%,#ca8200 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f3ddba', endColorstr='#ca8200',GradientType=0 ); /* IE6-9 */
+}
+
+.navbar li {
+padding:0;
+border-left:1px solid #fed801;
+border-right:1px solid #e99603;
+}
+
+.navbar li:first-child {
+border-left:none;
+}
+
+.navbar li a {
+color:#000;
+font-size:15px;
+/*text-shadow:1px 1px 1px #300404;*/
+font-weight:normal;
+text-transform:uppercase;
+}
+
+.navbar li a:hover, .dropdown-menu, .dropdown-toggle:focus, .navbar li.active a{
+/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#a21010+0,fe1919+50,b00303+100 */
+background: #ea2903; /* Old browsers */
+background: -moz-linear-gradient(top, #ea2903 0%, #fe1919 50%, #b00303 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top, #ea2903 0%,#fe1919 50%,#b00303 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom, #ea2903 0%,#fe1919 50%,#b00303 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ea2903', endColorstr='#b00303',GradientType=0 ); /* IE6-9 */
+color:#fff;
+}
+
+.dropdown-menu {
+}
+
+.navbar-toggle{
+border:1px solid #000;
+color:#000;
+}
+.navbar-toggle .icon-bar{
+color:#000;
+background-color:#000;
+}
+#navbar{
+	padding-left:0;
+	padding-right:0;
+}
+
+
+#runningtext{
+
+background:transparent no-repeat left;
+padding:5px 20px;
+color:#fff;
+font-size:14px;
+}
+
+
+#langkahmain_wrapper{
+margin-bottom:10px;
+margin-top:10px;
+}
+
+#game-slider {
+    background: rgba(0, 0, 0, 0) url("../img/bg_carousel.jpg") repeat-x scroll center 0;
+    height: 131px;
+	margin-top:30px;
+	margin-bottom:0px;
+    padding-top: 12px;
+}
+
+.imgproduk {
+margin-bottom:30px;
+}
+
+
+.page-header {
+margin:0;
+padding:0;
+border:0;
+padding-bottom:10px;
+}
+
+
+#content-wrapper{
+/*background: #111111 url("../images/bg_posthome.png") repeat-x scroll center top;*/
+background-color:#111111;
+/*background-image:url("../images/bg_posthome.png");*/
+/*background-position:center;*/
+background-repeat: repeat-x;
+
+padding-top:5px;
+padding-bottom:5px;
+min-height:100px;
+margin-top:10px;
+margin-bottom:10px;
+box-shadow: 5px 5px 5px #000;
+}
+
+
+#content-wrapper .page-header h1 {
+    color: #ffae00;
+	font-family:trebuchet;
+    font-size: 40px;
+    line-height: normal;
+    text-decoration: blink;
+    text-transform: uppercase;
+}
+
+
+#banner-wrapper{
+margin-top:10px;
+margin-bottom:10px;
+min-height:320px;
+background-color:#000;
+}
+
+
+#fixed_togel {
+    background: rgba(0, 0, 0, 0) url("../images/bg_togel.png") no-repeat scroll 0 0;
+    display: block;
+    height: 112px;
+    margin-left: 10px;
+    width: 230px;
+}
+
+
+#homenews-wrapper{
+
+}
+
+#homenews-wrapper h3{
+font-size:1.5em;
+}
+
+#homenews-wrapper .thumbnail{
+background:none;
+border:0;
+margin-top:20px;
+}
+
+#homenews-wrapper .caption{
+color:#fff;
+margin:0;
+padding:0;
+}
+
+#homenews-wrapper .caption p{
+max-height:41px;
+overflow:hidden;
+}
+
+#homenews-wrapper .caption a{
+color:#ffd800;
+}
+
+#footer{
+padding:10px;
+background:#970000;
+color:#fff;
+text-transform:uppercase;
+}
+
+#footertext {
+background-color:#222;
+border-radius:10px;
+padding:20px 10px;
+margin-bottom:10px;
+}
+
+#socmed-wrapper{
+margin-top:0px;	
+}
+
+#socmed-wrapper .btn-facebook {
+    background-color: #3b5998;
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+#socmed-wrapper .btn-twitter {
+    background-color: #55acee;
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+#socmed-wrapper .btn-youtube {
+    background-color: #e22c29;
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+#socmed-wrapper .btn-pinterest {
+    background-color: #BD2126;
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+#socmed-wrapper .btn-instagram {
+    background-color: #2A5B83;
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+#socmed-wrapper .btn-googleplus {
+    background-color: #DC483C;
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+#socmed-wrapper .btn-rss {
+    background-color: #FF6600;
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+#socmed-wrapper .btn-social-icon {
+    height: 45px;
+	width: 45px;
+    overflow: hidden;
+    padding: 0px;
+	padding-top:3px;
+	margin-right:5px;
+	margin-top:0px;
+	margin-bottom:3px;
+    position: relative;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+	display:inline-block;
+	text-align:center;
+	font-size:36px;
+	border-radius:20px;
+	border:2px solid #fff;
+	line-height:0px;
+}
+
+#bank-wrapper{
+	padding:5px;
+	margin:5px;
+}
+
+#hasiltogel-wrapper{
+padding: 16px 10px;
+border:1px solid #fed801;
+
+/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#c10505+0,110000+100 */
+background: #c10505; /* Old browsers */
+background: -moz-linear-gradient(top,  #c10505 0%, #110000 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  #c10505 0%,#110000 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  #c10505 0%,#110000 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#c10505', endColorstr='#110000',GradientType=0 ); /* IE6-9 */
+}
+
+#hasiltogel-wrapper .togelheading {
+font-size:18px;
+color:#fed801;
+}
+
+#hasiltogel-wrapper .togelsub {
+font-size:11px;
+color:#fed801;
+}
+
+#hasiltogel-wrapper .hasiltogel {
+font-size:32px;
+font-weight:bold;
+color:#fed801;
+line-height:normal;
+}
+
+#hasiltogel-wrapper a {
+}
+
+.border {
+background:none; border:none;
+border-bottom:1px solid #171717;
+margin:0; padding:0;
+margin-top:15px;
+}
+
+.table {
+border:1px solid #a60000;
+}
+
+.table thead tr th {
+text-transform:uppercase;
+text-align:center;
+border:1px solid #a60000;
+
+/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#c10505+0,110000+100 */
+background: #c10505; /* Old browsers */
+background: -moz-linear-gradient(top,  #c10505 0%, #110000 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  #c10505 0%,#110000 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  #c10505 0%,#110000 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#c10505', endColorstr='#110000',GradientType=0 ); /* IE6-9 */
+}
+
+.table tbody tr td {
+text-align:center;
+color:#333;
+border:1px solid #777;
+
+/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#fcfff4+0,b3bead+100 */
+background: #fcfff4; /* Old browsers */
+background: -moz-linear-gradient(top,  #fcfff4 0%, #b3bead 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  #fcfff4 0%,#b3bead 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  #fcfff4 0%,#b3bead 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#fcfff4', endColorstr='#b3bead',GradientType=0 ); /* IE6-9 */
+}
+
+#homenews_wrapper{
+background-color:#282626;
+border-radius : 15px;
+box-shadow: 5px 5px 3px #131111;
+}
+#homenews_wrapper .item_berita{
+min-height:20px;
+margin-bottom:30px;
+margin-top:20px;
+padding-right:20px;
+padding-left:20px;
+}
+#homenews_wrapper time{
+color:#ff0000;
+padding:0;margin:0;
+}
+#homenews_wrapper h4 {
+padding:0;
+margin:0;
+}
+
+#homenews-header {
+background:url(../img/centerheading2.png) no-repeat 15px center, url(../img/centerheading3.png) no-repeat right, url(../img/centerheading.png) repeat-x;
+height:39px;
+border-bottom:0;
+}
+
+#homenews-header2 {
+background:url(../img/centerheading.png) repeat-x;
+height:39px;
+border-bottom:0;
+}
+
+#homenews-header h3, #homenews-header2 h3 {
+margin:0;
+line-height:39px;
+padding:0 8%;
+text-shadow:0 0 5px #ff1919;
+}
+
+#homenews-header2 h3 {
+padding:0;
+}
+
+#homenews-header h3, #homenews-header a {
+color:#fff;
+}
+
+#jadwalbank_wrapper {
+background-color:#131111;
+border-radius : 10px;
+box-shadow: 5px 5px 3px #181717;
+}
+#jadwalbank_wrapper #daftarbank {
+padding-left:10px;
+}
+#jadwalbank_wrapper .jadwalbank{
+margin-bottom:20px;
+
+}
+#jadwalbank_wrapper .txt-yellow{
+color:#ffba00;
+}
+
+
+.floatside{
+position:fixed;
+z-index:10;
+top:80px;
+width:200px;
+}
+.item_sidefloat{
+margin:5px 0;
+}
+#sideleft{
+left:10px;
+}
+
+#sideright{
+right:0px;
+}
+#sideright{
+text-align:center;
+margin:15px 0px;
+}
+
+.baris_kontak{
+display:block;
+background-color:#1e1e1e;
+margin:10px 10px;
+border-radius:20px;
+cursor:pointer;
+width:50px;
+height:47px;
+overflow:hidden;
+transition: width 0.5s;
+-webkit-transition: width 0.5s;
+}
+
+.baris_kontak .value{
+cursor:text;
+margin-left:10px;
+}
+.baris_kontak:hover{
+width:170px;
+}
+
+#navbar-wrapper{
+margin-top:-10px;
+}
+
+#navbar-wrapper .navbar{
+	margin-bottom:0;
+}
+
+.full-width, full_width{
+width:100%;
+}
+
+#sidesosial{
+
+}
+#sidesosial div{
+width:200px;
+height:48px;
+text-align:left;
+padding-top:15px;
+right:-20px;
+cursor:pointer;
+position:relative;
+right:-160px;
+transition: right 0.5s;
+-webkit-transition: right 0.5s;
+
+}
+#sidesosial div:hover{
+right:0;
+}
+#sidesosial .fa{
+margin-left:15px;
+margin-right:15px;
+}
+#sidesosial .instagram{
+background:#a25137;
+}
+#sidesosial .twitter{
+background:#1ca0f1;
+}
+#sidesosial .googleplus{
+background:#be0000;
+}
+#sidesosial .pinterest{
+background:#ff0000;
+}
+#sidesosial .facebook{
+background:#3B5998;
+}
+
+#contact_wrapper {
+background:#000;border:1px solid red;
+color:#fff;
+padding:10px 10px 5px 10px;
+}
+#contact_wrapper a, #contact_wrapper a:hover{
+color:#fff;
+text-decoration:none;
+}
+#contact_wrapper .col-sm-3{
+padding-left:5px;
+padding-right:5px;
+padding-top:5px;
+}
+
+h4, h5, h6{
+color:#ffc000;
+}
+
+/*-- start animasi --*/
+/* Pulse Shrink */
+@-webkit-keyframes hvr-pulse-shrink {
+  to {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+  }
+}
+
+@keyframes hvr-pulse-shrink {
+  to {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+  }
+}
+
+.hvr-pulse-shrink {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -moz-osx-font-smoothing: grayscale;
+}
+.hvr-pulse-shrink:hover, .hvr-pulse-shrink:focus, .hvr-pulse-shrink:active {
+  -webkit-animation-name: hvr-pulse-shrink;
+  animation-name: hvr-pulse-shrink;
+  -webkit-animation-duration: 0.3s;
+  animation-duration: 0.3s;
+  -webkit-animation-timing-function: linear;
+  animation-timing-function: linear;
+  -webkit-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
+  -webkit-animation-direction: alternate;
+  animation-direction: alternate;
+}
+/* Grow Shadow */
+.hvr-grow-shadow {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: box-shadow, transform;
+  transition-property: box-shadow, transform;
+}
+.hvr-grow-shadow:hover, .hvr-grow-shadow:focus, .hvr-grow-shadow:active {
+  box-shadow: 0 10px 10px -10px rgba(0, 0, 0, 0.5);
+  -webkit-transform: scale(1.1);
+  transform: scale(1.1);
+}
+
+/* Float Shadow */
+.hvr-float-shadow {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -moz-osx-font-smoothing: grayscale;
+  position: relative;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: transform;
+  transition-property: transform;
+}
+.hvr-float-shadow:before {
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  content: '';
+  top: 100%;
+  left: 5%;
+  height: 10px;
+  width: 90%;
+  opacity: 0;
+  background: -webkit-radial-gradient(center, ellipse, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0) 80%);
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0) 80%);
+  /* W3C */
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: transform, opacity;
+  transition-property: transform, opacity;
+}
+.hvr-float-shadow:hover, .hvr-float-shadow:focus, .hvr-float-shadow:active {
+  -webkit-transform: translateY(-5px);
+  transform: translateY(-5px);
+  /* move the element up by 5px */
+}
+.hvr-float-shadow:hover:before, .hvr-float-shadow:focus:before, .hvr-float-shadow:active:before {
+  opacity: 1;
+  -webkit-transform: translateY(5px);
+  transform: translateY(5px);
+  /* move the element down by 5px (it will stay in place because it's attached to the element that also moves up 5px) */
+}
+
+
+.fa-refresh {
+    animation-duration: 1s;
+}
+
+
+#loader {
+display:inline-block;
+}
+#loader i{
+    animation: 0.5s linear 0s normal none infinite running spin;
+}
+
+@keyframes spin {
+0% {
+    transform: rotate(0deg);
+}
+100% {
+    transform: rotate(359deg);
+}
+}
+
+#banner-wrapper .row .col-sm-8 {
+padding:0;
+}
+
+
+/*-- end animasi --*/

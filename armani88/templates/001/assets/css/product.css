@@ -1,0 +1,210 @@
+
+
+/* POST PRODUCT LIST */
+#center .homeproduct, #center .homeproduct li,
+#center .postdetproduct, #center .postdetproduct li,
+#center .postproduct, #center .postproduct li,
+#center .allproduct, #center .allproduct li
+ {
+list-style:none;
+margin:0px; padding:0px;
+}
+
+#center .homeproduct li, 
+#center .postdetproduct li, 
+#center .postproduct li, 
+#center .allproduct li 
+{
+background:#fff;
+padding:15px 8px;
+margin:0px 10px;
+width:195px;
+overflow:hidden;
+float:left;
+text-align:center;
+margin-bottom:20px;
+border:1px solid #e9e7e7;
+-moz-border-radius:5px;
+-o-border-radius:5px;
+-webkit-border-radius:5px;
+-khtml-border-radius:5px;
+border-radius:5px;
+}
+
+#center .homeproduct li {
+width:202px; 
+}
+
+#center .homeproduct li a,
+#center .postdetproduct li a,
+#center .postproduct li a,
+#center .allproduct li a
+{
+color:#000000;
+}
+
+#center .homeproduct li a:hover,
+#center .postdetproduct li a:hover,
+#center .postproduct li a:hover,
+#center .allproduct li a:hover
+{
+color:#ed220d;
+text-decoration:none;
+}
+
+#center .homeproduct li a img,
+#center .postdetproduct li a img,
+#center .postproduct li a img,
+#center .allproduct li a img
+{
+	-moz-transition-duration:.5s;
+	-o-transition-duration:.5s;
+	-webkit-transition-duration:.5s;
+	-khtml-transition-duration:.5s;
+	transition-duration:.5s;
+}
+
+#center .homeproduct li a img:hover,
+#center .postdetproduct li a img:hover,
+#center .postproduct li a img:hover,
+#center .allproduct li a img:hover
+{
+}
+
+#center .homeproduct li .price,
+#center .postdetproduct li .price,
+#center .postproduct li .price,
+#center .allproduct li .price
+{
+line-height:0px;
+font-size:16px;
+color:#016ead;
+font-weight:bold;
+text-align:center;
+}
+
+#center .homeproduct li a.butview,
+#center .postdetproduct li a.butview,
+#center .postproduct li a.butview,
+#center .allproduct li a.butview
+{
+	display:block;
+	line-height:31px;
+	font-size:16px;
+	color:#000;
+	background-image:url(../images/but1.jpg);
+	background-position:top;
+	background-repeat:repeat-x;
+	text-align:center;
+	font-weight:bold;
+	width:85px;
+	margin-top:10px;
+	margin-right:10px;
+	
+	-moz-border-radius:5px;
+	-o-border-radius:5px;
+	-webkit-border-radius:5px;
+	-khtml-border-radius:5px;
+	border-radius:5px;
+}
+
+#center a.butview:hover
+{
+	background-position:bottom;
+	color:#ffffff;
+}
+
+#center .price {
+padding:10px 0;
+}
+
+/* MARGIN EACH PRODUCT */
+#center .homeproduct li:first-child {
+margin-left:0px;
+}
+
+#center .homeproduct li:nth-child(3n+1) {
+margin-left:0px;
+}
+
+#center .homeproduct li:nth-child(3n+3) {
+margin-right:0px;
+}
+
+#center .postproduct li:nth-child(3n+1) {
+margin-left:0px;
+}
+
+#center .postdetproduct li:nth-child(3n+1) {
+margin-left:0px;
+}
+
+#center .allproduct li:nth-child(4n+4) {
+margin-right:0px;
+}
+
+
+/* ==================================================== 	ADDITIONAL IMAGE */
+
+#center .postdetproduct li ul.addimg {
+margin:0px; padding:0px;
+margin:0px 5px;
+}
+
+#center .postdetproduct li ul.addimg li
+{
+background:none;
+padding:0px;
+width:50px;
+height:50px;
+float:left;
+margin:0px 8.5px 10px 8.5px;
+cursor:pointer;
+border:none;
+}
+
+#center .postdetproduct li ul.addimg li img {
+width:50px;
+height:50px;
+border:1px solid #ccc;
+-moz-transition-duration:0.5s;
+-webkit-transition-duration:0.5s;
+-o-transition-duration:0.5s;
+-khtml-transition-duration:0.5s;
+transition-duration:0.5s;
+}
+
+#center .postdetproduct li ul.addimg li img:hover {
+border-color:#999;
+}
+
+#center .postdetproduct li ul.addimg li:first-child {
+margin-left:0px;
+}
+
+#center .postdetproduct li ul.addimg li:last-child {
+margin-right:0px;
+}
+
+#center a .productname,
+#center .productname
+{
+text-transform:capitalize;
+color:#444;
+}
+
+#center .homeproduct li a .productname,
+#center .postproduct li a .productname,
+#center .postdetproduct li a .productname,
+#center .allproduct li a .productname
+{
+font-size:14px;
+text-transform:capitalize;
+color:#444;
+font-weight:bold;
+padding-bottom:5px;
+height:35px;
+}
+
+/* ==================================================== 	ADDITIONAL IMAGE */
+

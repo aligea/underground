@@ -1,0 +1,87 @@
+/* jQuery Countdown styles 1.6.3. */
+.bgcountdown {
+	border: 1px solid #850101;
+	background: 
+			url(../../template/001/images/batas_countdown.png) no-repeat 93px 70px,
+			url(../../template/001/images/batas_countdown.png) no-repeat 180px 70px,
+			url(../../template/001/images/batas_countdown.png) no-repeat 260px 70px,
+			url(../../template/001/images/batas_countdown.png) no-repeat 365px 70px,
+			url(../../template/001/images/bg_countdown.png) repeat-x top;
+	
+	background-color:#7a0000;
+	width:473px;
+	height:139px;
+	color:#fff;
+	
+	-moz-border-radius:5px 5px 0 0;
+	-o-border-radius:5px 5px 0 0;
+	-webkit-border-radius:5px 5px 0 0;
+	border-radius:5px 5px 0 0;
+}
+
+.hdg_countdown {
+font-family:calibrib;
+text-transform:uppercase;
+font-size:24px;
+color:#ffd800;
+text-shadow:1px 1px 0px #5f0101;
+margin:15px 0 18px 12px;
+}
+
+.countdown_rtl {
+	direction: rtl;
+}
+.countdown_holding span {
+	color: #888;
+}
+.countdown_row {
+	clear: both;
+	width: 100%;
+	padding: 0px 2px;
+	text-align: center;
+}
+.countdown_show1 .countdown_section {
+	width: 98%;
+}
+.countdown_show2 .countdown_section {
+	width: 48%;
+}
+.countdown_show3 .countdown_section {
+	width: 32.5%;
+}
+.countdown_show4 .countdown_section {
+	width: 24.5%;
+}
+.countdown_show5 .countdown_section {
+	width: 19.5%;
+}
+.countdown_show6 .countdown_section {
+	width: 16.25%;
+}
+.countdown_show7 .countdown_section {
+	width: 14%;
+}
+.countdown_section {
+	font-family:calibri;
+	display: block;
+	float: left;
+	font-size: 16px;
+	text-align: center;
+	padding:0px 0 0px 0;
+}
+.countdown_section:first-child {
+border:none;
+}
+
+.countdown_amount {
+	font-size: 72px;
+	text-shadow:1px 1px 1px #444;
+	font-family:BebasNeue;
+	text-align:center;
+	line-height:60px;
+}
+.countdown_descr {
+	display: block;
+	width: 100%;
+	font-size:18px;
+}

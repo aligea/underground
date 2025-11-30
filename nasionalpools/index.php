@@ -1,0 +1,24 @@
+<?php
+session_start();
+//session_cache_limiter(false);
+require 'config.php';
+require 'libraries/class/izyredbean.php';
+require 'libraries/Slim-2.6.2/Slim/Slim.php';
+require 'modules/AppModules.php';
+
+$app = new \Slim\Slim();
+$app->config('debug', false);
+$app->log->setEnabled(false);
+$app->error(function (\Exception $e) use ($app) {
+    $app->halt(500, $e->getMessage());
+});
+
+//-- langsung cek appRouters.php
+
+$app->hook('slim.before', 'AppModules::init_helpers');
+$app->hook('slim.before', 'AppModules::init_models');
+$app->hook('slim.before', 'AppModules::init_controllers');
+$app->hook('slim.before', 'AppModules::init_routers');
+
+$app->run();
+?>

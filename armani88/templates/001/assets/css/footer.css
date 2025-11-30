@@ -1,0 +1,67 @@
+.bgfooter {
+padding:10px 0;
+width:960px;
+margin:20px auto 0px auto;
+}
+
+#game-slider {
+height:131px;
+background:url(../images/bg_slider.png) repeat-x;
+margin-top:20px;
+padding-top:12px
+}
+
+.footlogo {
+margin:0 10px;
+margin-bottom:-5px;
+}
+
+.footbank {
+width:518px;
+height:34px;
+position:relative;
+}
+
+.foot_facebook, .foot_twitter {
+position:absolute;
+width:34px;
+height:34px;
+}
+
+.foot_facebook {
+right:44px;
+}
+
+.foot_twitter {
+right:0px;
+}
+
+ul.footnav, ul.footnav li {
+margin:0;
+padding:0;
+list-style:none;
+}
+
+ul.footnav li {
+float:left;
+margin:10px 0;
+border-left:1px solid #424242; 
+padding:0 8px;
+line-height:10px;
+}
+
+ul.footnav li:first-child {
+border:none;
+}
+
+ul.footnav li a {
+color:#555;
+text-transform:uppercase;
+}
+
+.copyright {
+	font-size:12px;
+	 color:#555;
+	 padding-left:10px;
+	 line-height:16px;
+}

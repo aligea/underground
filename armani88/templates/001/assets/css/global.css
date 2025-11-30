@@ -1,0 +1,81 @@
+/* 
+	Resets defualt browser settings
+	reset.css
+*/
+
+#slides {
+	z-index:100;
+	width:590px;
+}
+
+.slides_container {
+	width:590px;
+	overflow:hidden;
+	display:none;
+}
+
+
+
+.slides_container a {
+	width:616px;
+	height:300px;
+	display:block;
+}
+
+.slides_container a img {
+	display:block;
+}
+
+/*
+	Next/prev buttons
+*/
+
+#slides .next,#slides .prev {
+	width:50px;
+	height:50px;
+	display:block;
+	z-index:101;
+}
+
+#slides .next {
+	position:relative;
+	margin-top:-50px;
+	margin-left:945px;
+}
+
+#slides .prev {
+	margin-top:-160px;
+	margin-left:470px;
+	background-color:#CCC;
+	position:relative;
+}
+
+/*
+	Pagination
+*/
+
+.pagination {
+	position:relative;
+	margin-top:0px;
+}
+
+.pagination li {
+	float:left;
+	margin:0 1px;
+	list-style:none;
+}
+
+.pagination li a {
+	display:block;
+	width:19px;
+	height:0;
+	padding-top:0px;
+	background-image:url(../img/pagination.png);
+	background-position:0 0;
+	float:left;
+	overflow:hidden;
+}
+
+.pagination li.current a {
+	background-position:0 -19px;
+}

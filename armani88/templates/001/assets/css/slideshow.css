@@ -1,0 +1,71 @@
+.slideshow {
+	margin-bottom:0px;
+}
+
+/* start SIDE livechat */
+.side_livechat {
+position:relative;
+width:316px;
+height:269px;
+background:url(../images/side_livechat.png) no-repeat top;
+padding:50px 0 0 0;
+}
+
+.side_livechat ul, .side_livechat li {
+margin:0; padding:0;
+list-style:none;
+}
+
+.side_livechat li {
+height:31px;
+padding:10px 0;
+line-height:55px;
+font-family:centuryGothic;
+padding-left:55px;
+margin:0 20px;
+}
+
+.side_livechat li.ym {
+background:url(../images/ym.png) no-repeat center left;
+}
+
+.side_livechat li.phone {
+background:url(../images/phone.png) no-repeat center left;
+}
+
+.side_livechat li.bbm {
+background:url(../images/bbm.png) no-repeat center left;
+}
+
+.side_livechat li.whatsapp {
+background:url(../images/whatsapp.png) no-repeat center left;
+}
+
+.side_livechat li.line {
+background:url(../images/line.png) no-repeat center left;
+}
+
+/* end SIDE livechat */
+
+.img_slideshow {
+overflow:hidden;
+
+-moz-border-radius: 15px 0 0 15px;
+-o-border-radius: 15px 0 0 15px;
+-webkit-border-radius: 15px 0 0 15px;
+border-radius:  15px 0 0 15px;
+}
+
+.but_sideregister {
+display:block;
+width:245px;
+height:54px;
+background:url(../images/but_register.png) no-repeat top;
+position:absolute;
+bottom:30px;
+right:20px;
+}
+
+.but_sideregister:hover {
+background-position:bottom;
+}

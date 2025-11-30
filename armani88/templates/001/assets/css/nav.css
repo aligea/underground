@@ -1,0 +1,171 @@
+/* 
+------------ ATTENTION !!!
+------------ SEMUA STYLE DI FILE INI BERPENGARUH TERHADAP TAMPILAN WEBSITE. JIKA ADA PERUBAHAN DI WEBSITE, CUKUP UBAH DI STYLE YANG SUDAH TERSEDIA DI FILE INI YANG DIBERI COMMENT :: "izy css" ::
+
+PERINGATAN:
+FILE CSS SELAIN external.css dan nav.css INI TIDAK BOLEH DIGANGGU GUGAT. KARENA DAPAT MENGGANGGU STABILITAS TAMPILAN WEBSITE.
+ */
+
+
+/*
+-----------------------------------------------
+Navigation
+----------------------------------------------- */
+
+.bgtopnav {
+margin-top:110px;
+margin-left:150px;
+/* background:url(../images/bgtopnav.png) repeat-x; izy css - bg topnavigasi */
+}
+
+ul.nav,
+ul.nav * { margin:0;padding:0;}
+ul.nav {
+  position:relative;
+  height:1em; /* izy css - tinggi background topnav */
+  }
+
+ul.main li ul {
+	top:3.5em; /* izy css - jarak subnav dari topnav */
+}
+
+/* navigation (horizontal subnavigation)
+----------------------------------------------- */
+ul.nav li:hover ul {left:0;z-index:10}
+
+/* navigation (vertical subnavigation)
+----------------------------------------------- */
+ul.main li {
+	position:relative;
+	top:0;
+	left:0;
+	cursor:pointer;
+	float:left;
+	text-align:center;
+	list-style-type:none;
+	font-weight:normal;
+}
+
+ul.main li:first-child {
+border-left:none;
+}
+
+ul.main li ul {
+	cursor:default;
+	position:absolute;
+	height:auto;
+	/* top:4.2em; izy css - jarak subnav dari topnav */
+	background-position:0 0 !important;
+	left:-9000px;
+	border-top:0;
+	width:240px;
+}
+ul.main li ul li {
+	padding:0;
+	border:none;
+	width:auto;
+	max-width:none;
+}
+ul.main li a { /* izy css - link topnav keadaan normal */
+	line-height:48px;
+	font-family:centuryGothic;
+	font-weight:normal;
+	text-decoration:none;
+	text-transform:uppercase;
+	display:block;
+	float:left;
+	font-size:14px;
+	line-height:48px;
+	color:#fff;
+	padding:0 0.90em;
+	background:url(../images/batasnav.png) no-repeat left;
+}
+
+ul.main li:first-child a {
+background:none;
+}
+
+ul.main li:hover a { /* izy css - keadaan topnav hover */
+	color:#ffd800;
+}
+
+ul.main li ul li a {
+	position:relative !important; /* ie Mac */
+	cursor:pointer !important;
+	white-space:nowrap;
+	width:12em; /* izy css - lebar subnav */
+	line-height:2.5em; /* izy css - tinggi subnav */
+	height:2.5em;
+	text-align:left;
+	font-weight:normal;
+	float:none;
+	
+}
+
+ul.main li:hover ul li a { background:none; color:#cecece; background-color:#111; text-shadow:none; display:block; float:none; -moz-border-radius:0; -o-border-radius:0; -webkit-border-radius:0; border-radius:0;} /* izy css - style keadaan subnav normal */
+ul.main li:hover ul li a:hover {color:#fff; background:#0a0a0a;} /* izy css - style keadaan subnav hover */
+ul.main li:hover a:active {background:none;} /* izy css - keaadan topnav saat di klik */
+ul.main li:hover ul li a:active {color:#fff; background:none;} /* izy css - keaadan subnav saat di klik */
+
+
+/* subnav costum */
+
+#topnav .bgsubnav1 {
+text-align:left;
+}
+
+#topnav .bgsubnav2 {
+background-color:#111;
+padding:10px 0px 20px 0px;
+}
+
+#topnav .bgsubnav2 a, #topnav .bgsubnav2 div {
+background:none;
+font-weight:normal;
+text-transform:none;
+float:none;
+}
+
+#topnav .bgsubnav2 table th {
+color:#ffcc00;
+font-family:BebasNeue;
+font-size:21px;
+font-weight:normal;
+text-transform:uppercase;
+padding-bottom:0px;
+text-align:left;
+}
+
+#topnav .bgsubnav2 table td, #topnav .bgsubnav2 table th {
+padding:0 20px;
+}
+
+#topnav .bgsubnav2 table td a {
+font-family:arial;
+font-size:14px;
+height:0;
+width:auto;
+min-height:23px;
+margin-right:10px;
+color:#fff;
+border:none;
+padding:0;
+}
+
+#topnav .bgsubnav2 table td a:hover {
+color:#f59c00;
+}
+
+#topnav .bgsubnav2 table {
+			
+}
+
+#topnav .bgsubnav2 .border_bottom_subnav {
+width:100%;
+height:8px;
+background-color:#f59c00;
+position:relative;
+top:20px;
+}
+
+
